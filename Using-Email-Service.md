@@ -31,13 +31,16 @@ const sendMail = await this.mailerService
         subject: 'Testing Usermanager Mail services√',
         template: 'email', // The `.pug` or `.hbs` extension is appended automatically.
         context: {  // Data to be sent to template engine.
-          hosturl: 'http://emmsdan.com',
-          heading: 'john doe',
-          body: 'Hi, I am a very short body',
-          buttonurl: 'http://google.com/emmsdan',
-          buttontext: 'Visit EmmsDan',
-          footerurl: 'http://twitter.com',
-          footertext: 'why did I put twitter'
+          hostURL: 'http://usermanager.io',  //your hosturl to be used on the logo
+          logoURL: '', // logo url
+          heading: 'Registration Success', // header. text only
+          body: 'Hi, I am a very short body', // the main body of the message. can include html tags
+          useButton: true, // if button is to be displayed default false
+          buttonURL: 'http://google.com/emmsdan',
+          buttonText: 'Confirm Account',
+          footerURL: 'http://unsubscribe.com',
+          footerText: 'unsubscribe'
         },
       });
 ```
+
