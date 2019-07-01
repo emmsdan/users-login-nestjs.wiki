@@ -20,6 +20,8 @@ const sendMail = await this.mailerService
       });
 ```
 ### Using Templates
+You can add your own ***.hbs*** templates in `'dist/static/templates/'`
+
 #### Current Variable:
 
 
@@ -30,6 +32,7 @@ const sendMail = await this.mailerService
         from: 'noreply@usermanager.com',
         subject: 'Testing Usermanager Mail services√',
         template: 'email', // The `.pug` or `.hbs` extension is appended automatically.
+
         context: {  // Data to be sent to template engine.
           hostURL: 'http://usermanager.io',  //your hosturl to be used on the logo
           logoURL: '', // logo url
@@ -41,6 +44,7 @@ const sendMail = await this.mailerService
           footerURL: 'http://unsubscribe.com',
           footerText: 'unsubscribe'
         },
+
       });
 ```
 
