@@ -18,6 +18,7 @@ const sendMail = await this.mailerService
         text: 'Hi, Hope we meet you well',
         html: '<h1>Hi, Hope we meet you well</h1>',
       });
+  console.log(sendMail);
 ```
 ### Using Templates
 You can add your own ***.hbs*** templates in `'dist/static/templates/'`
@@ -44,7 +45,6 @@ const sendMail = await this.mailerService
           footerURL: 'http://unsubscribe.com',
           footerText: 'unsubscribe'
         },
-
       });
+ console.log(sendMail);
 ```
-
